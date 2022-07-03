@@ -18,18 +18,18 @@ One important point about MySQL container is that according to [this answer](htt
 ## 5. MailCow
 Normally, most websites come with a mail server.  [MailCow](https://mailcow.email/) is a popular, open-source, and free mailserver suit. Our project uses `git` to automatically download MailCow to `/mailcow/` directory when `configure.sh` is run. MailCow officially comes in dockerized version, and has a `generate_config.sh` script to create its configuration. After downloading MailCow from its git repository, `configure.sh` runs `.generate_config.sh` and `docker compose up` in `/mailcow/` directory. The rest of the containers are then added to MailCow's network by `docker connect` command.
 # Resources
- As I have mentioned in the `README.MD` file. The project has been developed while I was learning many of the involved technologies. I have used the following resources while developing these sections, and I would like to recommend going through them for people in a similar condition:
+ As I have mentioned in the `README.MD` file. The project has been developed while I was learning many of the involved technologies. The links below can come in handy for beginners:
 
 1. [Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers](https://www.youtube.com/watch?v=fqMOX6JJhGo&list=PLKt7o--gPzq1DwWmFqc62Znt0N1rsCHsw&index=2)
-2. [Nginx Server Complete Course With Core Concept](https://www.youtube.com/playlist?list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G)
-3. [Docker - NGINX, PHP, MYSQL](https://www.youtube.com/watch?v=tXg24aFcp-0&list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G&index=2)
-4. [Nginx ModSecurity Tutorial | Nginx WAF](https://www.youtube.com/watch?v=5eRxOYbaIEI&list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G&index=3)
-5. [Learn Proper NGINX Configuration Context Logic](https://www.youtube.com/watch?v=C5kMgshNc6g&list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G&index=5)
-6. [NGINX Linux Server | Common Configurations](https://www.youtube.com/watch?v=MP3Wm9dtHSQ&list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G&index=5)
-7. [Andrew docker-alpine-nginx-modsec](https://github.com/andrewnk/docker-alpine-nginx-modsec)
-8. [Install a mail server on Linux in 10 minutes - docker, docker-compose, mailcow](https://www.youtube.com/watch?v=4rzc0hWRSPg&list=PLKt7o--gPzq0Y75ctw3apYUvHTXMD-PrM&index=1)
-9.[Mail server DNS records - setup and configuration explained](https://www.youtube.com/watch?v=o66UFsodUYo&list=PLKt7o--gPzq0Y75ctw3apYUvHTXMD-PrM&index=2)
-10. [How to Automate MySQL Database Backups in Linux](https://blog.sqlbak.com/how-to-automate-mysql-database-backups-in-linux)
-11. [Linux Crash Course - The sed Command](https://www.youtube.com/watch?v=nXLnx8ncZyE&list=PLKt7o--gPzq1rrRWo5ZqZtkRymEPjPrqj&index=2)
-12. [Linux Commands Tutorial - sed basics](https://www.youtube.com/watch?v=uVJpq_Tq-fE&list=PLKt7o--gPzq1rrRWo5ZqZtkRymEPjPrqj&index=1)
-13. [Regular Expressions (Regex) Tutorial: How to Match Any Pattern of Text](https://www.youtube.com/watch?v=sa-TUpSx1JA&list=PLKt7o--gPzq1yyTxeK73FyrtEIdXB8whi&index=1)
+1. [Nginx Server Complete Course With Core Concept](https://www.youtube.com/playlist?list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G)
+1. [Docker - NGINX, PHP, MYSQL](https://www.youtube.com/watch?v=tXg24aFcp-0&list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G&index=2)
+1. [Nginx ModSecurity Tutorial | Nginx WAF](https://www.youtube.com/watch?v=5eRxOYbaIEI&list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G&index=3)
+1. [Learn Proper NGINX Configuration Context Logic](https://www.youtube.com/watch?v=C5kMgshNc6g&list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G&index=5)
+1. [NGINX Linux Server | Common Configurations](https://www.youtube.com/watch?v=MP3Wm9dtHSQ&list=PLKt7o--gPzq2DOOV0m2Au9nh28QtvHq1G&index=5)
+1. [Andrew docker-alpine-nginx-modsec](https://github.com/andrewnk/docker-alpine-nginx-modsec)
+1. [Install a mail server on Linux in 10 minutes - docker, docker-compose, mailcow](https://www.youtube.com/watch?v=4rzc0hWRSPg&list=PLKt7o--gPzq0Y75ctw3apYUvHTXMD-PrM&index=1)
+1. [Mail server DNS records - setup and configuration explained](https://www.youtube.com/watch?v=o66UFsodUYo&list=PLKt7o--gPzq0Y75ctw3apYUvHTXMD-PrM&index=2)
+1. [How to Automate MySQL Database Backups in Linux](https://blog.sqlbak.com/how-to-automate-mysql-database-backups-in-linux)
+1. [Linux Crash Course - The sed Command](https://www.youtube.com/watch?v=nXLnx8ncZyE&list=PLKt7o--gPzq1rrRWo5ZqZtkRymEPjPrqj&index=2)
+1. [Linux Commands Tutorial - sed basics](https://www.youtube.com/watch?v=uVJpq_Tq-fE&list=PLKt7o--gPzq1rrRWo5ZqZtkRymEPjPrqj&index=1)
+1. [Regular Expressions (Regex) Tutorial: How to Match Any Pattern of Text](https://www.youtube.com/watch?v=sa-TUpSx1JA&list=PLKt7o--gPzq1yyTxeK73FyrtEIdXB8whi&index=1)
